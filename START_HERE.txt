@@ -1,0 +1,17 @@
+AUDIOSAN | PUBLIC PREVIEW
+
+NEW INSTALL
+1. Install Python 3.10+ with Tk (3.12 recommended).
+2. Extract the ZIP and double-click Install_Audiosan.cmd.
+3. Choose Install & launch, or Run without installing.
+4. Import your own manuscript. Record in Voiceover; local AI is optional.
+5. For export, install FFmpeg/FFprobe and configure them in Setup.
+
+UPDATING AN EXISTING COPY
+Save recordings, pause/cancel pending AI, wait for current operations,
+then Exit Audiosan inside the app. Back up the library shown in Setup.
+Extract into your existing portable application folder and replace code
+files, or install a side-by-side version. Run Run_Audiosan.cmd from the
+updated folder. Do not delete your library, database, or audio.
+
+See README.md for the complete workflow, requirements and limitations.
